@@ -39,7 +39,7 @@ export const Sidebar: React.FC = () => {
         </div>
         <div>
           <h1 className="text-lg font-bold bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
-            Truth Lens
+            TruthLens
           </h1>
           <p className="text-xs text-muted-foreground">AI Bias Detection</p>
         </div>

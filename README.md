@@ -1,6 +1,6 @@
-# Bias Detector Pro
+# TruthLens
 
-A professional bias detection and analysis tool for media content and data analysis.
+AI-powered bias detection and analysis for Indian and international media content.
 
 ## Features
 
@@ -37,7 +37,7 @@ This project is built with:
 1. Clone the repository:
 ```bash
 git clone <repository-url>
-cd bias-detector-pro
+cd truthlens
 ```
 
 2. Install dependencies:
